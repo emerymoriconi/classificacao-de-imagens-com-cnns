@@ -2,7 +2,7 @@
 
 A detecção e classificação de leucócitos imaturos em lâminas de sangue é uma tarefa essencial no apoio ao diagnóstico de doenças hematológicas, como a leucemia mieloide aguda (LMA). Esses tipos celulares, quando presentes em quantidade elevada no sangue periférico, podem indicar alterações graves na produção e maturação das células da medula óssea. A análise manual, feita por especialistas em microscopia, é um processo demorado, sujeito a variações humanas e que demanda alta experiência. Assim, o uso de **redes neurais convolucionais (CNNs)** para automatizar essa classificação pode aumentar a precisão, reduzir o tempo de diagnóstico e auxiliar médicos e laboratórios no monitoramento de pacientes de forma mais eficiente.
 
-Este projeto tem como objetivo treinar e avaliar diferentes arquiteturas de Redes Neurais Convolucionais (CNNs) aplicadas a um problema de classificação de imagens voltada para a área da saúde, mais especificamente detecção de leucócitos imaturos em imagens de lâminas de sangue. Foram utilizadas arquiteturas conhecidas como **Xception, ResNet (50 e 101), VGG (16 e 19), EfficientNetB3, DenseNet (121 e 201), MobileNet e MobileNetV2**.
+Este projeto tem como objetivo treinar e avaliar diferentes arquiteturas de Redes Neurais Convolucionais (CNNs) aplicadas a um problema de classificação de imagens voltada para a área da saúde, mais especificamente detecção de leucócitos imaturos em imagens de lâminas de sangue. Foram utilizadas arquiteturas conhecidas como **ResNet (50 e 101), VGG 19, EfficientNetB3, DenseNet (121 e 201), MobileNet e MobileNetV2**.
 
 ---
 
